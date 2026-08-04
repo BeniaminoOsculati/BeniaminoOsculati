@@ -79,7 +79,6 @@ More recently, I have been integrating AI capabilities into engineering workflow
 
 - [Website](https://beniaminoosculati.github.io)
 - [LinkedIn](https://www.linkedin.com/in/beniamino-osculati/)
-- [GitHub](https://github.com/BeniaminoOsculati/)
 
 ---
 
